@@ -142,7 +142,7 @@ Ensure the `{{TEST_MODE_MESSAGE}}` and `{{MEMBER_ID}}` placeholders are present 
 - Check logs for debugging issues like file errors or API failures.
 
 ## Notes
-- **Rate Limits**: The free model (`deepseek/deepseek-chat-v3-0324:free`) has a limit of 50 requests/day (1000/day with 10+ credits). Test sparingly to avoid hitting limits. Consider purchasing credits on OpenRouter for more reliable testing.
+- **Rate Limits**: Test sparingly to avoid hitting limits. Consider purchasing credits on OpenRouter for more reliable testing.
 - **Legal/Ethical Considerations**: Automated ticket purchasing may violate [https://tixcraft.com](https://tixcraft.com)'s terms of service. Use production mode (`TEST_MODE=False`) cautiously and verify compliance. The test site (`https://ticket-training-2.onrender.com/`) is assumed safe for automation.
 - **browser_use Compatibility**: Ensure the `browser_use` library is installed and compatible with your system. Contact the library maintainer for specific version requirements.
 
