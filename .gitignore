@@ -1,0 +1,5 @@
+# uv environment
+.venv/
+
+# Environment variables
+.env
